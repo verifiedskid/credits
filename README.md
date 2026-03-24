@@ -1,2 +1,6 @@
 # credits
-view all of the credits for VerifiedSkid
+
+**let the credits roll...**
+
+## quite literally everything
+- Pxsl
